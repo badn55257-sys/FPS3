@@ -1,0 +1,10 @@
+{
+  "name": "battle-arena-x-multiplayer-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "WebSocket multiplayer server for Battle Arena X protocol v5",
+  "scripts": {"start": "node src/index.js", "dev": "node --watch src/index.js"},
+  "engines": {"node": ">=20"},
+  "dependencies": {"ws": "^8.18.3"}
+}
